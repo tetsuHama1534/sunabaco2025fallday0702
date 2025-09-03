@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>3時間で公開まで！ホームページ制作超入門講座 | SUNABACO</title>
+  <meta name="description" content="最短で形にして、きちんと公開まで体験できる超入門WordPress講座。基本操作、テーマ選び、更新管理を3時間で学べます。" />
+  <meta property="og:title" content="3時間で公開まで！ホームページ制作超入門講座" />
+  <meta property="og:description" content="WordPressの基本から公開までを3時間で体験。テーマ選びや更新管理まで学べる超入門講座。" />
+  <meta property="og:type" content="website" />
+  <style>
+    :root { --bg:#0b0c10; --fg:#f7f7f7; --muted:#c9c9c9; --brand:#4fc3f7; --card:#15161a; }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic UI",Meiryo,sans-serif;background:var(--bg);color:var(--fg);line-height:1.7}
+    a{color:var(--brand);text-decoration:none} a:hover{text-decoration:underline}
+    header{padding:48px 20px;text-align:center;background:linear-gradient(180deg,#101217,transparent)}
+    .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+    h1{font-size:clamp(26px,4vw,36px);margin:0 0 8px}
+    .lead{color:var(--muted);margin:0 0 24px}
+    .card{background:var(--card);border:1px solid #222;border-radius:16px;padding:24px;margin:16px 0}
+    h2{font-size:22px;margin:0 0 12px}
+    ul{padding-left:1.2em;margin:0}
+    .meta{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 0;color:var(--muted)}
+    .btn{display:inline-block;background:var(--brand);color:#001016;padding:12px 18px;border-radius:12px;font-weight:700;margin-top:12px}
+    footer{padding:32px 20px;color:#9aa0a6;text-align:center;border-top:1px solid #1f2226;margin-top:40px}
+    .note{font-size:13px;color:#9aa0a6}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>3時間で公開まで！ホームページ制作超入門講座</h1>
+      <p class="lead">
+        「最短で形にして、きちんと公開」までを3時間で体験。<br/>
+        WordPressの基本操作、失敗しないテーマ選び、安心して更新できる管理方法を身につけます。
+      </p>
+      <div class="meta">
+        <div>開催日：<strong>2025年9月6日（土）</strong></div>
+        <div>時間：<strong>13:00–16:00</strong></div>
+        <div>会場：オンライン / 各サテライト</div>
+      </div>
+      <a class="btn" href="https://sunabaco.com/event/wp-beginner/" target="_blank" rel="noopener">公式イベントページを見る</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>この講座で学べること</h2>
+      <ul>
+        <li>WordPressの基本操作とページ作成の流れ</li>
+        <li>テーマ選びとカスタマイズのコツ（つまずきにくい進め方）</li>
+        <li>日々の更新・管理をラクにするポイント</li>
+      </ul>
+      <p class="note">※講座の趣旨・学習項目は公式ページの記載に基づき要約しています。</p>
+    </section>
+
+    <section class="card">
+      <h2>こんな方におすすめ</h2>
+      <ul>
+        <li>ホームページを作りたいが、何から始めるか分からない方</li>
+        <li>WordPressを超基礎から短時間で掴みたい方</li>
+        <li>デザインや更新に不安があり、一度流れを体験したい方</li>
+        <li>趣味や仕事で自分のサイトを持ちたい方</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>講座のねらい</h2>
+      <p>
+        パソコンやデザインに自信がなくても大丈夫。必要最小限の手順で公開まで体験し、
+        明日から自分で運用できる下地を作ることを目指します。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>申込・詳細</h2>
+      <p>
+        申し込み方法・受講料・参加条件など、最新情報は公式イベントページをご確認ください。
+      </p>
+      <p><a href="https://sunabaco.com/event/wp-beginner/" target="_blank" rel="noopener">SUNABACO イベント詳細ページ</a></p>
+      <p class="note">※本ページはイベント紹介のための要約版ランディングページです。正式情報は公式ページが優先されます。</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <small>© 2025 Event Info (Unofficial summary). Source: SUNABACO.</small>
+    </div>
+  </footer>
+</body>
+</html>
